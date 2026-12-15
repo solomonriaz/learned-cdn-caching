@@ -1,0 +1,74 @@
+[
+ {
+  "cache_share": 0.005,
+  "policy": "LRU",
+  "this_repo": 0.241575,
+  "libcachesim": 0.241575
+ },
+ {
+  "cache_share": 0.005,
+  "policy": "GDSF",
+  "this_repo": 0.43097,
+  "libcachesim": 0.434175
+ },
+ {
+  "cache_share": 0.005,
+  "policy": "S3-FIFO",
+  "this_repo": 0.3343525,
+  "libcachesim": 0.3468825
+ },
+ {
+  "cache_share": 0.005,
+  "policy": "W-TinyLFU",
+  "this_repo": 0.33319,
+  "libcachesim": 0.3879775
+ },
+ {
+  "cache_share": 0.02,
+  "policy": "LRU",
+  "this_repo": 0.3859825,
+  "libcachesim": 0.3859825
+ },
+ {
+  "cache_share": 0.02,
+  "policy": "GDSF",
+  "this_repo": 0.5646575,
+  "libcachesim": 0.56495
+ },
+ {
+  "cache_share": 0.02,
+  "policy": "S3-FIFO",
+  "this_repo": 0.474405,
+  "libcachesim": 0.4760775
+ },
+ {
+  "cache_share": 0.02,
+  "policy": "W-TinyLFU",
+  "this_repo": 0.46275,
+  "libcachesim": 0.495975
+ },
+ {
+  "cache_share": 0.08,
+  "policy": "LRU",
+  "this_repo": 0.5528025,
+  "libcachesim": 0.5528025
+ },
+ {
+  "cache_share": 0.08,
+  "policy": "GDSF",
+  "this_repo": 0.6697375,
+  "libcachesim": 0.66986
+ },
+ {
+  "cache_share": 0.08,
+  "policy": "S3-FIFO",
+  "this_repo": 0.604815,
+  "libcachesim": 0.60383
+ },
+ {
+  "cache_share": 0.08,
+  "policy": "W-TinyLFU",
+  "this_repo": 0.55833,
+  "libcachesim": 0.608525
+ }
+]
