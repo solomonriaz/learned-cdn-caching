@@ -1,5 +1,7 @@
 # Learned CDN caching: how much is a perfect predictor worth?
 
+[![tests](https://github.com/solomonriaz/learned-cdn-caching/actions/workflows/tests.yml/badge.svg)](https://github.com/solomonriaz/learned-cdn-caching/actions/workflows/tests.yml)
+
 Learned eviction policies such as LRB ([Song et al., NSDI 2020](https://www.usenix.org/conference/nsdi20/presentation/song)) try to imitate Belady's rule: evict the object whose next request is furthest away. The question here is how much of the gap between today's heuristics and that oracle a learned model actually closes.
 
 The experiment splits the gap into two parts by running the LRB mechanism with the *true* time to next request:
